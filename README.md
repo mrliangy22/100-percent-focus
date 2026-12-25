@@ -22,7 +22,7 @@ I also use Little Snitch on my Mac to control network access. I maintain those r
 
 ### Time-locked passwords
 
-I set a random administrator password on my Mac and lock it in drand Timevault until a time I choose. That keeps me from using the password to turn off the curfew early.
+My Mac administrator password is 16 characters long, with the characters arranged in random order. I can type it myself without memorizing it. I lock it in drand Timevault until a time I choose. That keeps me from using the password to turn off the curfew early.
 
 The script below handles the separate four-digit Screen Time passcode.
 
