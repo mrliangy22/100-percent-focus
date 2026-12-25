@@ -4,13 +4,17 @@ A personal setup that blocks distracting apps and websites during focus time whi
 
 ## The existing setup
 
-### iPhone and iPad restrictions
+### iPhone and iPad supervision
 
-The profile in `ios/` sets DNS, website, and app restrictions.
+I use Apple's supervised mode. The profile in `ios/` sets the DNS server and limits which apps and websites I can use.
+
+I export my iMazing organization file, which includes the supervision certificate. I save it in an encrypted archive in iCloud, then remove the organization from iMazing on my Mac.
 
 ### Mac curfew
 
 The script in `macos/night_guard.sh` checks the time. Between 23:30 and 06:30, it opens `curfew.app`. The accompanying `launchd` file runs the check every five minutes and when it loads. The script uses my Mac username and app path.
+
+The script and the `launchd` file belong to `root`. I lock both with `uchg`. I need administrator access to unlock them before I can edit or delete them.
 
 ### Network rules
 
@@ -18,7 +22,9 @@ I also use Little Snitch on my Mac to control network access. I maintain those r
 
 ### Time-locked passwords
 
-I use drand Timevault to store passwords needed to change or remove restrictions until a chosen time. The Screen Time workflow below handles its four-digit passcode automatically.
+I set a random administrator password on my Mac and lock it in drand Timevault until a time I choose. That keeps me from using the password to turn off the curfew early.
+
+The script below handles the separate four-digit Screen Time passcode.
 
 ## Why the Mac generates the Screen Time passcode
 
