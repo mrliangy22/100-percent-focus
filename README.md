@@ -41,7 +41,15 @@ Sign in to the same Apple Account on all three devices and turn on **Share Acros
 - On Mac, open **System Settings > Screen Time**.
 - On iPhone and iPad, open **Settings > Screen Time**.
 
-Screen Time settings and usage data can then sync between the devices. I use the Mac to set up the shared restrictions and generate the passcode. After changing it, check the limits on each device before starting the focus period. Apple also updates the passcode on the other devices after a Screen Time passcode reset when sharing is enabled. [Screen Time sharing](https://support.apple.com/guide/mac-help/wrp2jwrzghnm/mac), [Screen Time passcodes](https://support.apple.com/102677)
+Screen Time settings and usage data can then sync between the devices. I use the Mac to set up the shared restrictions and generate the passcode. After changing it, check the limits on each device before starting the focus period. [Screen Time sharing](https://support.apple.com/guide/mac-help/wrp2jwrzghnm/mac)
+
+### How I prevent early resets
+
+I can [reset my Screen Time passcode](https://support.apple.com/102677) with the Apple Account I chose for recovery. The new code then syncs to all three devices.
+
+I use separate random passwords for that Apple Account and its linked QQ Mail account. During focus periods, I block QQ Mail on my iPhone and Mac and limit access to the trusted phone number. NextDNS also blocks selected [Apple sign-in servers](https://support.apple.com/101555) on my iPhone.
+
+When I tested this on my iPhone, I couldn’t reset the passcode through my Apple Account.
 
 ## Set up the script once
 
@@ -85,4 +93,4 @@ The script converts the chosen date into a duration before starting `tle`. Progr
 
 The typing step relies on the new-passcode field having focus and on Screen Time moving to its confirmation field after four digits. The script reports that it sent the input. Confirming the change in System Settings is part of the setup.
 
-The passcode exists in memory while the script runs. Screen Time also has recovery options, including an Apple Account reset. Review those options when setting up your restrictions. [Screen Time recovery](https://support.apple.com/102677)
+The passcode exists in memory while the script runs.
